@@ -52,3 +52,27 @@
 yarn install
 yarn dev
 ```
+
+## Тестирование
+
+В проекте реализованы базовые **unit** и **integration** тесты с использованием
+**Vitest** и **Testing Library**.
+
+### Покрытие
+
+- **Unit-тесты**
+  - Redux slice (`todo-slice`)
+  - Селекторы (`selectors`)
+- **Integration-тесты**
+  - Компоненты с реальным Redux store (`TodoInput`)
+
+Тесты проверяют бизнес-логику, работу reducers, селекторов и пользовательские сценарии
+(ввод текста, отправка формы, обновление состояния).
+
+### Запуск тестов
+
+```bash
+yarn test        # watch-режим
+yarn test:run    # однократный прогон (CI / локально)
+yarn test:ui     # интерактивный UI Vitest
+```

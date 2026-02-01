@@ -8,3 +8,8 @@ export type Todo = {
 };
 
 export type Filter = 'all' | 'active' | 'completed';
+
+export type TodosState = {
+	items: Todo[];
+	filter: Filter;
+};

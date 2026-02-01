@@ -1,12 +1,7 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import type { Filter, Todo, TodoId } from './types';
+import type { Filter, Todo, TodoId, TodosState } from './types';
 
-type TodosState = {
-	items: Todo[];
-	filter: Filter;
-};
-
-const initialState: TodosState = {
+export const initialState: TodosState = {
 	items: [],
 	filter: 'all',
 };
